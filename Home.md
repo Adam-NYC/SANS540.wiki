@@ -14,6 +14,16 @@ Workflows helps with tool chain and security controls. Automated workflow.
 ![Screenshot 2022-11-12 123617](https://user-images.githubusercontent.com/118071335/201487186-9caabcaa-e6d5-4b63-8a1a-2d2ca9677059.jpg)
 
 
+Run commands to validate vCPU quota:
+
+aws service-quotas get-service-quota --service- code ec2 --quota-code L-1216C47A | jq 'Quota.Value'
+
+
+
+
+
+
+
 
 
 
