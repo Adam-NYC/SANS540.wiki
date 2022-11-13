@@ -16,7 +16,20 @@ Workflows helps with tool chain and security controls. Automated workflow.
 
 Run commands to validate vCPU quota:
 
+
 aws service-quotas get-service-quota --service- code ec2 --quota-code L-1216C47A | jq 'Quota.Value'
+
+
+----------------------------------------------------------------------------------------------------------------------------
+
+Go to sansurl.com/sans-setup-videos
+
+
+----------------------------------------------------------------------------------------------------------------------------
+
+Section 1.2 DevOps & Security Challenges
+
+
 
 
 
