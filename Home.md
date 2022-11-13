@@ -29,6 +29,15 @@ Go to sansurl.com/sans-setup-videos
 
 Section 1.2 DevOps & Security Challenges
 
+CALMS is common leans for understanding DevOps and for driving DevOps change.
+
+Your organization succeeds when it reaches "CALMS"
+
+Culture: People come first
+Automation: Rely on tools for efficiency and repeatability
+Lean: Apply lean engineering practices to continuously learn and improve
+Measurement: use data to drive decisions and improvements
+Sharing: Share ideas, information, and goals across silos
 
 
 
