@@ -76,6 +76,8 @@ Trello is a modern online Kanban board.
 
 Goals of lean engineering.
 
+Lean at ING group.  Went from infrastructure setup time 200 days to 2 hours
+
 
 
 
