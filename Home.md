@@ -65,6 +65,19 @@ Continuous development with guard rails - build in responsible defaults and auto
 Chaos Engineering - Failures will happen, always be prepared.
 
 
+Everything is code and check it into version control.
+
+Amazon does 50 million changes in 2014.  More than one change every second every day
+Dozens of data centers, over 1 million servers
+
+Modern ways of the Kanban board
+
+Trello is a modern online Kanban board.
+
+Goals of lean engineering.
+
+
+
 
 
 
