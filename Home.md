@@ -39,6 +39,37 @@ Lean: Apply lean engineering practices to continuously learn and improve
 Measurement: use data to drive decisions and improvements
 Sharing: Share ideas, information, and goals across silos
 
+------------------------------------------------------
+
+Devops Unicorns
+
+Nextflix - CHAOS Engineering
+
+Amazon - 
+
+Google -
+
+Twitter -
+
+Etsy - 
+
+
+----------------------------------------------------------------------------------------------------------------------
+
+CALMS Culture - Failures are accepted and expected.
+
+NoOps- Developers are responsible for deploying, monitoring, and supporting their services.
+
+Continuous development with guard rails - build in responsible defaults and automated checks
+
+Chaos Engineering - Failures will happen, always be prepared.
+
+
+
+
+
+
+
 
 
 
