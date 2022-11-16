@@ -83,6 +83,14 @@ MTTR recovery window instead of MTTF (Time to failure)
 CALMS - Measurement at Etsy.  Continuous Deployment - From 2x/week to 50x / day
 
 
+DEVOPS Culture Resources
+
+* the phoenix project
+* 5 dysfunctions of a team
+* Lean Enterprise
+* Building a DevOps Culture
+* The Unicorn Project
+
 
 
 
