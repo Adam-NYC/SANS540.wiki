@@ -100,6 +100,39 @@ GIT based version control systems
 
 DM Repositories has a jenkins file and a dockerfile
 
+Learn about CI/CD pipelines.
+
+learn how Jenkins works specifically.
+
+The most common version control systems include:
+
+Github , Azure DevOps, Gitlab, Bitbucket.
+
+------------------------------------------------------------------------
+
+Dictionary:
+
+Repository - History and all branches, compressed (local and remote)
+
+Branch - Pointer to a snapshot of your changes
+
+Working tree - Checked-out branch; Files ready to edit
+
+Staging area - File change snapshots waiting to be committed to repository
+
+Key actions:
+
+Clone: Make a local copy of a remote repository
+
+Add: Snapshot of a changed file from the working tree
+
+Commit: Update the repository with the changes in the staging area
+
+Push/ pull : Exchange data between remote and local repos
+
+----------------------------------------------------------------------------------------------------------------------------------
+
+
 
 
 
