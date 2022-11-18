@@ -92,6 +92,14 @@ DEVOPS Culture Resources
 * The Unicorn Project
 
 
+--------------------------------------------------------------------------------------------------------------------------
+
+Step 1 , learn gitlab
+
+GIT based version control systems
+
+DM Repositories has a jenkins file and a dockerfile
+
 
 
 
