@@ -132,6 +132,8 @@ Push/ pull : Exchange data between remote and local repos
 
 ----------------------------------------------------------------------------------------------------------------------------------
 
+Left off at 1.3 DevOps Toolchain - 5: Git Concepts
+
 
 
 
